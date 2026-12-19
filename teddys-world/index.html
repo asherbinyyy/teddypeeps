@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-assets="../assets/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Teddy’s World · Teddy Peeps</title>
+<meta name="description" content="Step into Teddy’s World. Every house is a part of Teddy Peeps, a creative agency in Cairo and Dubai.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Teddy Peeps">
+<meta property="og:url" content="https://asherbinyyy.github.io/teddypeeps/teddys-world/">
+<meta property="og:title" content="Welcome to Teddy’s World · Teddy Peeps">
+<meta property="og:description" content="Step into a world of balloon houses. Every house is a part of Teddy Peeps, a creative agency in Cairo and Dubai. Website concept by 3XA Digital.">
+<meta property="og:image" content="https://asherbinyyy.github.io/teddypeeps/teddys-world/img/share.jpg">
+<meta property="og:image:secure_url" content="https://asherbinyyy.github.io/teddypeeps/teddys-world/img/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Teddy’s World: a pink balloon Teddy in a field of balloon houses">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Welcome to Teddy’s World · Teddy Peeps">
+<meta name="twitter:description" content="Step into a world of balloon houses. Every house is a part of Teddy Peeps, a creative agency in Cairo and Dubai. Website concept by 3XA Digital.">
+<meta name="twitter:image" content="https://asherbinyyy.github.io/teddypeeps/teddys-world/img/share.jpg">
+<meta name="theme-color" content="#12060f">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/ui/world.webp">
+<link rel="preload" as="image" href="img/ui/world-l.webp">
+<link rel="stylesheet" href="style.css?v=62">
+</head>
+<body>
+<canvas id="world" aria-label="Teddy’s World: a sunlit field with a pink balloon Teddy, five balloon houses"></canvas>
+<div id="ui" data-mode="home">
+  <div id="title"><h1><img src="img/ui/world.webp" alt="Welcome to Teddy’s World" width="1100" height="496"></h1></div>
+  <button id="homeBtn" aria-label="See the whole world"><img src="../assets/img/logo.png" alt=""></button>
+  <button id="night" class="px" aria-pressed="false" aria-label="Night mode"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9L7 7M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg></button>
+  <div id="signs"></div>
+  <button class="edge l"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></i><span></span></button><button class="edge r"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></i><span></span></button><div id="tip" aria-hidden="true"></div>
+  <div id="foot">
+    <div id="start"><p id="hint">Tap Teddy or any house to go in</p></div>
+    <p id="fhint">Drag to look around, tap a flag to see the work</p>
+    <button id="wide" class="px">Back to Teddy</button>
+    <p id="swipe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Swipe to explore, tap to go in<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></p>
+    <div id="row"><nav id="dock" class="px" aria-label="Houses"></nav></div>
+  </div>
+</div>
+<div id="iris" aria-hidden="true"></div>
+<section id="room" role="dialog" aria-modal="true" hidden><button id="back" class="px">&lt; Back outside</button><div id="roomBody"></div></section>
+<dialog id="lightbox" aria-label="Preview"><div id="lbBody"></div><div id="lbBar"><span id="lbCap"></span><button id="lbX" class="px">Close</button></div></dialog>
+<i id="barT" aria-hidden="true"></i><i id="barB" aria-hidden="true"></i>
+<div id="load" role="progressbar" aria-label="Opening Teddy’s World" aria-valuemin="0" aria-valuemax="100"><div id="neon"><img src="img/ui/world.webp" alt="" class="off"><div id="lit"><img src="img/ui/world-l.webp" alt="" id="lit1"><img src="img/ui/world-l.webp" alt="" id="lit2"></div><img src="img/ui/world.webp" alt="" class="on"></div></div>
+<script src="app.js?v=62"></script>
+</body>
+</html>
